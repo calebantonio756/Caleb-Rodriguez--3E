@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>proyecto tecnología</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #fff;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+    
+    .banner {
+      text-align: center;
+      padding: 60px 20px 80px;
+      position: relative;
+      overflow: hidden;
+      background: #fff;
+    }
+    
+    .banner h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      color: #1a1a1a;
+      margin: 0 0 50px 0;
+      line-height: 1.1;
+    }
+    
+    .banner-graphic {
+      max-width: 800px;
+      width: 90%;
+      aspect-ratio: 16 / 7;
+      margin: 0 auto;
+      border-radius: 12px;
+      background: linear-gradient(135deg, 
+        #2E5BFF 0%, 
+        #4A90E2 30%, 
+        #00BFFF 55%, 
+        #FF8C42 55%, 
+        #FF6B35 100%
+      );
+      position: relative;
+      box-shadow: 0 20px 40px rgba(46, 91, 255, 0.15);
+    }
+    
+    .banner-graphic::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #1E40FF 0%, #2563EB 100%);
+      clip-path: polygon(0 0, 45% 0, 35% 100%, 0% 100%);
+      border-radius: 12px;
+    }
+    
+    .banner-graphic::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(225deg, #2563EB 0%, #1E40FF 100%);
+      clip-path: polygon(35% 100%, 55% 45%, 100% 0, 100% 100%);
+      border-radius: 12px;
+    }
+
+    .contenido {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .contenido h2 {
+      color: #2E5BFF;
+      font-size: 1.8rem;
+      margin-top: 40px;
+      border-bottom: 2px solid #FF8C42;
+      padding-bottom: 8px;
+    }
+
+    .contenido h3 {
+      color: #1a1a1a;
+      font-size: 1.3rem;
+      margin-top: 30px;
+    }
+
+    .contenido p, .contenido li {
+      font-size: 1.1rem;
+    }
+
+    .ejemplo-codigo {
+      background: #f4f4f4;
+      border-left: 4px solid #2E5BFF;
+      padding: 16px;
+      border-radius: 4px;
+      overflow-x: auto;
+      font-family: 'Courier New', monospace;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #f8f9fa;
+      color: #666;
+      margin-top: 60px;
+    }
+    
+    @media (max-width: 640px) {
+      .banner {
+        padding: 40px 16px 60px;
+      }
+      .banner h1 {
+        margin-bottom: 30px;
+      }
+      .banner-graphic {
+        aspect-ratio: 4 / 3;
+        border-radius: 8px;
+      }
+      .contenido {
+        padding: 20px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="banner">
+    <h1>Bienvenido a<br>La Página de Caleb Rodriguez</h1>
+    <div class="banner-graphic"></div>
+  </section>
+
+  <main class="contenido">
+    <h2>PROYECTO: CREACIÓN Y PUBLICACIÓN DE UNA PÁGINA WEB</h2>
+    
+    <h3>1. ¿Qué es una página web y para qué sirve?</h3>
+    <p>Una página web es un documento digital que ves en internet usando un navegador como Chrome, Safari o Firefox.</p>
+    <p><strong>¿Para qué sirve?</strong> Para mostrar información, imágenes, videos o servicios. Ejemplos: Wikipedia para investigar, YouTube para ver videos, o esta página que estoy creando para presentarme. Es como un cartel o un folleto, pero digital y disponible para todo el mundo 24/7.</p>
+
+    <h3>2. Explicación básica del funcionamiento de una web</h3>
+    <p>Funciona en 3 pasos simples:</p>
+    <ol>
+      <li><strong>Tú pides:</strong> Escribes una dirección como <code>www.google.com</code> en tu navegador.</li>
+      <li><strong>El servidor responde:</strong> Un computador especial llamado "servidor" tiene guardada esa página y te manda los archivos.</li>
+      <li><strong>Tu navegador dibuja:</strong> Tu navegador lee esos archivos, principalmente HTML, CSS y imágenes, y los convierte en la página que ves.</li>
+    </ol>
+    <p>Es como pedir comida: tú pides el platillo, la cocina lo prepara y el mesero te lo trae a la mesa.</p>
+
+    <h3>3. ¿Qué es el lenguaje HTML y un ejemplo sencillo?</h3>
+    <p><strong>HTML</strong> significa <em>HyperText Markup Language</em>. No es un lenguaje de programación, es un lenguaje de marcado. Sirve para darle estructura a la página: decir qué es un título, qué es un párrafo, dónde va una imagen. Usa "etiquetas" como <code>&lt;h1&gt;</code> para títulos o <code>&lt;p&gt;</code> para párrafos.</p>
+    <p><strong>Ejemplo sencillo:</strong></p>
+    <div class="ejemplo-codigo">
+&lt;!DOCTYPE html&gt;<br>
+&lt;html&gt;<br>
+&nbsp;&nbsp;&lt;head&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;Mi primera página&lt;/title&gt;<br>
+&nbsp;&nbsp;&lt;/head&gt;<br>
+&nbsp;&nbsp;&lt;body&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Hola Mundo&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Esta es mi primera página web.&lt;/p&gt;<br>
+&nbsp;&nbsp;&lt;/body&gt;<br>
+&lt;/html&gt;
+    </div>
+    <ul>
+      <li><code>&lt;title&gt;</code> es el nombre que aparece en la pestaña del navegador.</li>
+      <li><code>&lt;h1&gt;</code> es el título principal que ve el usuario.</li>
+      <li><code>&lt;p&gt;</code> es un párrafo de texto.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Proyecto de 3ero E - Creado por Caleb Rodriguez | 2026</p>
+  </footer>
+</body>
+</html>
